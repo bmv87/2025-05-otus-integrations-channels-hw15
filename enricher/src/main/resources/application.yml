@@ -1,0 +1,5 @@
+server:
+  port: 8889
+
+integration:
+  url: http://localhost:8888/rich
